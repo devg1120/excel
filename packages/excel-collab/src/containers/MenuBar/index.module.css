@@ -1,0 +1,48 @@
+.menubar-container {
+  border-bottom: 1px solid var(--borderColor);
+  padding: var(--mediumPadding) var(--largePadding);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.menubar-menu {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.theme-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.i18n,
+.fps,
+.theme {
+  margin-right: var(--mediumPadding);
+}
+.user {
+  display: flex;
+  align-items: center;
+}
+
+.status {
+  margin-right: var(--mediumPadding);
+  margin-left: var(--mediumPadding);
+  font-size: 20px;
+}
+.avatar {
+  margin-right: var(--mediumPadding);
+}
+
+.file {
+  margin-right: var(--mediumPadding);
+  cursor: pointer;
+}
+.login {
+  display: flex;
+  align-items: center;
+  color: var(--primaryColor);
+}

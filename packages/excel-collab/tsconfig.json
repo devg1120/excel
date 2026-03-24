@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "include": [
+    "src",
+    "src/**/*.json"
+  ],
+  "references": [
+    {
+      "path": "../../tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {
+    "rootDir": "src"
+  }
+}
