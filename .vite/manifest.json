@@ -1,0 +1,41 @@
+{
+  "../../excel-collab/lib/Chart-DS8J2num.mjs": {
+    "file": "assets/Chart-DS8J2num-C_JVMsE3.js",
+    "name": "Chart-DS8J2num",
+    "src": "../../excel-collab/lib/Chart-DS8J2num.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-BH6uBOac-B_nY8uhK.js",
+      "index.html"
+    ]
+  },
+  "../../excel-collab/lib/jszip.min-D4EwhyNs.mjs": {
+    "file": "assets/jszip.min-D4EwhyNs-CmhewvBg.js",
+    "name": "jszip.min-D4EwhyNs",
+    "src": "../../excel-collab/lib/jszip.min-D4EwhyNs.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-BH6uBOac-B_nY8uhK.js"
+    ]
+  },
+  "_chunk-BH6uBOac-B_nY8uhK.js": {
+    "file": "assets/chunk-BH6uBOac-B_nY8uhK.js",
+    "name": "chunk-BH6uBOac"
+  },
+  "index.html": {
+    "file": "assets/index-DG1qprLr.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_chunk-BH6uBOac-B_nY8uhK.js"
+    ],
+    "dynamicImports": [
+      "../../excel-collab/lib/Chart-DS8J2num.mjs",
+      "../../excel-collab/lib/jszip.min-D4EwhyNs.mjs"
+    ],
+    "css": [
+      "assets/index-vJ-7kgkU.css"
+    ]
+  }
+}
